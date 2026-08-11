@@ -4,7 +4,7 @@ A browser tool for the Level Design team: five days of production telemetry
 turned into maps of where players go, where they die, and what they ignore —
 plus match-by-match playback.
 
-**Live:** _<add the Vercel URL here after the first deploy>_
+**Live:** **https://player-journey-visualizer-ochre.vercel.app**
 
 ![Explore view](docs/explore.png)
 
