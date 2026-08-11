@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vercel/
+tsconfig.tsbuildinfo
+
+# Local verification harness — kept out of the submission on purpose.
+test/
+
+# Raw telemetry: 26 MB of inputs. The derived artifacts in public/data and
+# public/maps are what the app serves — rebuild them with `npm run data`.
+player_data/
+player_data.zip
+
+*.log
+.DS_Store
+.env
+.env.*
